@@ -10,8 +10,8 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327 \
 # The two archives the release publishes, each pinned by the digest its manifest line carries.
 SRC_URI = "https://github.com/yoke-project/yoke/releases/download/v${PV}/yoke-${PV}-source.tar.gz;name=source \
            https://github.com/yoke-project/yoke/releases/download/v${PV}/yoke-${PV}-modules.tar.gz;name=modules"
-SRC_URI[source.sha256sum] = "14b103a62e3dcdeef2b97be5512b69a55b5deeb35ce579bf7b08b9c0bcc7afb8"
-SRC_URI[modules.sha256sum] = "65193cbcb29d212cc67620cecd7980107b6c8865832e6618b3233671f711832b"
+SRC_URI[source.sha256sum] = "0d31f7cd849b925f8b7e54dbe2e1b60cf9dd712f2f9529504e2b4e0f7d3644fb"
+SRC_URI[modules.sha256sum] = "896b41245f295117d63e26b204995683f5e41f1140ce249242670a252e7e219d"
 
 # Both archives unpack into yoke-<version>/: the modules archive is the vendor/ directory of that tree.
 S = "${UNPACKDIR}/yoke-${PV}"
