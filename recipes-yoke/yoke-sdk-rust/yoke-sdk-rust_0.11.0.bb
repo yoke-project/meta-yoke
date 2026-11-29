@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327 \
 
 # The crate the family publishes, pinned by the digest its manifest line carries.
 SRC_URI = "crate://crates.io/yoke-sdk/${PV};name=yoke-sdk"
-SRC_URI[yoke-sdk.sha256sum] = "f33393bff878b4e766ca5cde16ff9a740700097968fad88132229f94a7c95318"
+SRC_URI[yoke-sdk.sha256sum] = "17b04921cd56a8cb66847b368c28767645d2d46ac9999b8b967b1ee360a336e1"
 
 S = "${CARGO_VENDORING_DIRECTORY}/yoke-sdk-${PV}"
 
