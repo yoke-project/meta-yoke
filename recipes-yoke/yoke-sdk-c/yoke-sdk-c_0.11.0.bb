@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327 \
 
 # The archive the release publishes, pinned by the digest its manifest line carries.
 SRC_URI = "https://github.com/yoke-project/yoke-sdk-c/releases/download/v${PV}/yoke-sdk-c-${PV}-source.tar.gz"
-SRC_URI[sha256sum] = "72b7bde467c61e997594e75f9f37b4a05b1d5e2c2bf9b833d45850005795c243"
+SRC_URI[sha256sum] = "13cb70f6f50fc69caf72bf9dccb331ad70e88b6a2b6fdf49c0c016dcfe39da0f"
 
 S = "${UNPACKDIR}/yoke-sdk-c-${PV}"
 
