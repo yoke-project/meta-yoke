@@ -8,14 +8,14 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327 \
                     file://NOTICE;md5=d449f03f350dad45b01299df4ea73840"
 
 # The definitions version the archive's record pins.
-DEFINITIONS_VERSION = "v0.7.0"
+DEFINITIONS_VERSION = "v0.8.0"
 
 # The archive the release publishes, pinned by the digest its manifest line carries; and the definitions
 # module its definitions were generated from, as the Go proxy serves it.
 SRC_URI = "https://github.com/yoke-project/yoke-sdk-cpp/releases/download/v${PV}/yoke-sdk-cpp-${PV}-source.tar.gz \
            https://proxy.golang.org/github.com/yoke-project/yoke/proto/@v/${DEFINITIONS_VERSION}.zip;name=definitions;downloadfilename=yoke-proto-${DEFINITIONS_VERSION}.zip;subdir=definitions-module"
-SRC_URI[sha256sum] = "e92c04f6778d9c241e6fa3e5c596c1d30f2aead32cdf16d32ec665f8e41a0e2b"
-SRC_URI[definitions.sha256sum] = "ccee663415f4c7c936fbfdd23a557b2cf173bd2fd809efe58ba4c609c31e1a71"
+SRC_URI[sha256sum] = "941a9cd561c7090d22b516c18ed063c758997634bc641d17f2ea2d7dbd68286e"
+SRC_URI[definitions.sha256sum] = "4c7fda757564396dcf2adae2d48d89ace01c057d1a8218b73387af99f84e1ef6"
 
 S = "${UNPACKDIR}/yoke-sdk-cpp-${PV}"
 
