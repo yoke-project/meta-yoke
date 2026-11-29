@@ -3,7 +3,7 @@
 # harnesses the recipe builds. Written again, never by hand, when the version changes.
 
 SRC_URI += "\
-    gomod://github.com/yoke-project/yoke/proto;version=v0.7.0;sha256sum=ccee663415f4c7c936fbfdd23a557b2cf173bd2fd809efe58ba4c609c31e1a71 \
+    gomod://github.com/yoke-project/yoke/proto;version=v0.8.0;sha256sum=4c7fda757564396dcf2adae2d48d89ace01c057d1a8218b73387af99f84e1ef6 \
     gomod://go.yaml.in/yaml/v3;version=v3.0.5;sha256sum=f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205 \
     gomod://golang.org/x/net;version=v0.57.0;sha256sum=f8d652c629374b43846ef4f2efd419e8d1c81779eb728306d09f0de1cc1bab80 \
     gomod://golang.org/x/sys;version=v0.47.0;sha256sum=cdac013ddced0262926ec29ffcda645da39670e61c7e5b761e572b6b1809bb1b \
