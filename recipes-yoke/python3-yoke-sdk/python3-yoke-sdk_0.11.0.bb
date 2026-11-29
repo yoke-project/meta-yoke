@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = "file://yoke_sdk-${PV}.dist-info/licenses/LICENSE;md5=86d3f3a
 # The wheel the release publishes, pinned by the digest its manifest line carries. A wheel is a zip,
 # unpacked as one.
 SRC_URI = "https://files.pythonhosted.org/packages/py3/y/yoke-sdk/yoke_sdk-${PV}-py3-none-any.whl;downloadfilename=yoke_sdk-${PV}-py3-none-any.zip;subdir=wheel"
-SRC_URI[sha256sum] = "04942d8f3487e625db7fe69f7aad0a28c26050635bd4a0ebb78312d654d9ec5b"
+SRC_URI[sha256sum] = "83508878724177cd7132ce67f172c5dec8180beb30dd4fb8095ff5bf9322f6d5"
 
 S = "${UNPACKDIR}/wheel"
 
